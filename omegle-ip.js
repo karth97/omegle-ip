@@ -1,10 +1,10 @@
 // ==UserScript==
 // @name         ome-ip
-// @license      MIT License
-// @namespace    https://github.com/EolnMsuk/ome-ip
+// @license      
+// @namespace    https://github.com/karth97/omegle-ip
 // @version      2.1
 // @description  Pro IP Tool for all omegle like sites (fixed & optimized)
-// @author       $eolnmsuk
+// @author       karth97
 // @match        https://ome.tv/*
 // @match        https://www.ome.tv/*
 // @match        https://omegleapp.me/*
